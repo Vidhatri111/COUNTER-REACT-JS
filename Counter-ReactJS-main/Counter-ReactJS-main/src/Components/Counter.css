@@ -1,0 +1,61 @@
+.counteBox{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(71, 71, 71, 0.291);
+    border-radius: 50px;
+    padding: 20px;
+    width: 300px;
+    /* box-sizing: border-box; */
+}
+
+.countNum{
+    color: white;
+    background-color: rgba(0, 0, 0, 0.685);
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.countNum h2{
+  font-family: sans-serif;
+  font-weight: 500;
+  font-size: 30px;
+}
+
+
+/* Increment animation (upar se niche) */
+.down {
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Decrement animation (niche se upar) */
+.up {
+    animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

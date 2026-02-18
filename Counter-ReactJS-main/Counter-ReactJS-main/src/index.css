@@ -1,0 +1,12 @@
+body{
+  background-color: #242424;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 95vh;
+}
+
+img{
+  cursor: pointer;
+  width: 50px;
+}
